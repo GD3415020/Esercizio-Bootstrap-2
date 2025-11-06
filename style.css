@@ -1,0 +1,54 @@
+header{
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    margin-bottom: 5vh;
+}
+
+.blocco{
+    margin-bottom: 30px;
+}
+
+.intestazione{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.locandina{
+    width: 100vw;
+    height: 100vh;
+}
+
+.titolo{
+    position: absolute;
+    top: calc(50% - 150px);
+    font-family: "Honk", system-ui;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-size: 150PX;
+    font-style: normal;
+    font-variation-settings: "MORF" 15, "SHLN" 100;
+}
+
+h2{
+    color: red;
+    margin-bottom: 30px;
+}
+
+h3{
+    color: blue !important;
+}
+
+.iscrizione{
+    border-radius: 10px;
+    border: 2px solid black;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.foot{
+    color: white;
+    padding-left: 20px;
+}
